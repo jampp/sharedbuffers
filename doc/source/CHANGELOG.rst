@@ -574,6 +574,6 @@ Added
 .. _chorde: https://bitbucket.org/claudiofreire/chorde
 .. _keepachangelog: http://keepachangelog.com/
 
-.. _BTS-90: https://jampphq.atlassian.net/browse/BTS-90
-.. _BTS-619: https://jampphq.atlassian.net/browse/BTS-619
-.. _BTS-618: https://jampphq.atlassian.net/browse/BTS-618
+.. _BTS-90: https://affle.atlassian.net/browse/BTS-90
+.. _BTS-619: https://affle.atlassian.net/browse/BTS-619
+.. _BTS-618: https://affle.atlassian.net/browse/BTS-618
